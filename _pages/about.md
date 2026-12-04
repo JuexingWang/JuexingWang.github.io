@@ -19,8 +19,8 @@ I received my bachelor's degree from Wuhan University and earned master's degree
 Recent News
 ======
 
-* **Sep 2026** Received the Dissertation Fellowship from Michigan State University.
-* **Sep 2026** Received an ACM Student Travel Grant to attend UbiComp/ISWC 2026.
+* **Sep 2026** Awarded the Dissertation Fellowship from Michigan State University.
+* **Sep 2026** Awarded an ACM Student Travel Grant to attend UbiComp/ISWC 2026.
 * **Jun 2026** Presented “Toward Physics-Grounded Environmental Intelligence through Wireless Sensing” at the [ACM MobiSys 2026 Rising Stars Forum](https://www.sigmobile.org/mobisys/2026/rising_stars_program/) in Cambridge, UK.
 * **May 2026** Awarded the Summer Research Fellowship from Michigan State University.
 * **Apr 2026** Selected as an **ACM MobiSys 2026 Rising Star**.
