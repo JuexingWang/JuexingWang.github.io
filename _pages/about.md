@@ -12,7 +12,7 @@ I am a final-year Ph.D. candidate in the Department of Computer Science and Engi
 -->
 I recently completed my Ph.D. in Computer Science at Michigan State University, where I was advised by Prof. [Tianxing Li](https://www.cse.msu.edu/~litianx2/). I will soon join Prof. [Jie Xiong](https://jiexiong1.github.io/)'s group at Nanyang Technological University (NTU) in Singapore as a postdoc.
 
-I received my bachelor's degree from Wuhan University and earned master's degrees in Electrical and Computer Engineering from Worcester Polytechnic Institute and in Computer Science from the University of Massachusetts Amherst. At UMass Amherst, I worked with Prof. Xiong on mmWave sensing.
+I received my bachelor's degree from Wuhan University and earned master's degrees in Electrical and Computer Engineering from Worcester Polytechnic Institute and in Computer Science from the University of Massachusetts Amherst.
 
 **Research Interests:** Physics-Grounded RF Sensing, Metasurface Design, Intelligent Wireless Systems, Multimodal AI, Environmental Intelligence
 
