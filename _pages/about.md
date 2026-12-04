@@ -6,15 +6,24 @@ redirect_from:
   - /about/
   - /about.html
 ---
+
+<!--
 I am a final-year Ph.D. candidate in the Department of Computer Science and Engineering at Michigan State University, advised by Prof. [Tianxing Li](https://www.cse.msu.edu/~litianx2/). I received my B.S. degree from Wuhan University, and subsequently earned Master’s degrees in Electrical and Computer Engineering from Worcester Polytechnic Institute and in Computer Science from the University of Massachusetts Amherst, where I worked on mmWave sensing under the guidance of Prof. [Jie Xiong](https://people.cs.umass.edu/~jxiong/).
+-->
+I recently completed my Ph.D. in Computer Science at Michigan State University, where I was advised by Prof. [Tianxing Li](https://www.cse.msu.edu/~litianx2/). I will soon join Prof. [Jie Xiong](https://jiexiong1.github.io/)'s group at Nanyang Technological University (NTU) in Singapore as a postdoc.
 
+I received my bachelor's degree from Wuhan University and earned master's degrees in Electrical and Computer Engineering from Worcester Polytechnic Institute and in Computer Science from the University of Massachusetts Amherst. At UMass Amherst, I worked with Prof. Xiong on mmWave sensing.
 
-**Research Interests:**  Wireless Sensing, Multimodal and Physics-aligned Learning, Environmental Monitoring, Smart Agriculture, Artificial Intelligence of Things
-
+**Research Interests:** Physics-Grounded RF Sensing, Metasurface Design, Intelligent Wireless Systems, Multimodal AI, Environmental Intelligence
 
 Recent News
 ======
-* **Apr 2026**   Selected for an Oral Presentation at the ACM MobiSys 2026 Rising Stars Forum
+
+* **Sep 2026** Received the Dissertation Fellowship from Michigan State University.
+* **Sep 2026** Received an ACM Student Travel Grant to attend UbiComp/ISWC 2026.
+* **Jun 2026** Presented “Toward Physics-Grounded Environmental Intelligence through Wireless Sensing” at the [ACM MobiSys 2026 Rising Stars Forum](https://www.sigmobile.org/mobisys/2026/rising_stars_program/) in Cambridge, UK.
+* **May 2026** Awarded the Summer Research Fellowship from Michigan State University.
+* **Apr 2026** Selected as an **ACM MobiSys 2026 Rising Star**.
 * **Mar 2026**   One paper is accepted at UbiComp'26 
 * **Jan 2026**   One paper is accepted at UbiComp'26
 * **Dec 2025**  One paper is accepted at Transactions on Mobile Computing (TMC)
